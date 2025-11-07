@@ -1,0 +1,22 @@
+
+/* Override Ant Design Table header background */
+.customTable :global(.ant-table-thead > tr > th) {
+  background-color:var(--bg-base-2, #F5F5F2);/*#f0f2f5;*/
+  color: #333;
+  font-weight: bold;
+}
+
+/* Change row hover effect */
+.customTable :global(.ant-table-tbody > tr:hover) {
+  background-color: var(--bg-informative-hover-select, #F0F4FD)
+}
+
+/* Customize pagination */
+.customTable :global(.ant-table-pagination) {
+  justify-content: center;
+  padding: 16px 0;
+}
+
+.customRow :global(.ant-table-row:hover) {
+  background-color: var(--bg-informative-hover-select, #F0F4FD) !important;
+}
